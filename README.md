@@ -15,7 +15,9 @@ An iPhone app that publishes one finished video to **TikTok, Instagram Reels, Yo
 👉 **[spreadout-seven.vercel.app](https://spreadout-seven.vercel.app)**
 
 ### Ivoire Connect
-A community app connecting the Ivorian community: built with **Next.js** and **Firebase**, with a mobile preview through Expo.
+*Loin du pays, jamais seul.* A verified community app for Ivorians living in the DMV (Washington DC, Maryland, Virginia), in French and English. Members join through invitations and vouches, then find their state's community, events, answers to everyday questions (a hairdresser, housing, a job) and useful contacts like the embassy.
+
+`Next.js` · `TypeScript` · `Firebase` · `Vercel` · `Expo`
 👉 **[ivoire-connect-seven.vercel.app](https://ivoire-connect-seven.vercel.app)**
 
 ---
